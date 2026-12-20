@@ -2,9 +2,11 @@
 
 Digital logic simulator in vanilla HTML/CSS/JS on an SVG 32×20 grid. Place, drag, wire and delete gates, run a double-buffered tick simulation, and save/load circuits as JSON.
 
-**Live site:** _add your URL_
+**Live site:** https://shrutika-gawande.github.io/gatecraft/
 
-**Screenshots / recording:** _add them here_
+**Screenshots / recording:**
+
+<img width="947" height="910" alt="image" src="https://github.com/user-attachments/assets/74f92c22-a4df-4648-b742-8be25d68fadb" />
 
 ## Features
 - Components: Toggle input, Clock, AND, OR, XOR, NOT, NAND, NOR, LED.
